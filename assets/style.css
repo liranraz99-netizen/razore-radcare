@@ -319,3 +319,6 @@ body{padding-bottom:84px}
 .report-fig{margin:1.4rem 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem}
 .report-fig img{width:100%;height:auto;display:block;border-radius:8px}
 .report-fig figcaption{margin-top:.5rem}
+.hero.sm .hero-cta{margin-top:1rem}
+.trust-line{margin-top:.6rem;font-size:var(--text-sm);font-weight:600;color:var(--primary-dark)}
+@media (max-width:520px){.cookie{padding:.55rem .75rem;font-size:.8rem;line-height:1.45;max-width:none}.cookie p{margin:0 0 .35rem}.cookie .btn{padding:.3rem .8rem}}
