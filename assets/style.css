@@ -316,3 +316,6 @@ body{padding-bottom:84px}
 .layers .layer select{width:100%;max-width:none;padding:.6rem .7rem;border:1.5px solid #9AA8A1;border-radius:10px;font:inherit;background:#fff}
 .mt06{margin-top:.6rem}.mt1{margin-top:1rem}.mt2{margin-top:2rem}
 .mono-c{fill:var(--leaf-soft);stroke:var(--primary)}.mono-t{fill:var(--primary-dark)}
+.report-fig{margin:1.4rem 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem}
+.report-fig img{width:100%;height:auto;display:block;border-radius:8px}
+.report-fig figcaption{margin-top:.5rem}
